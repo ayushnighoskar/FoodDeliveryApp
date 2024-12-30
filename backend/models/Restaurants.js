@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 const Schema = mongoose.Schema;
 
-// Define the schema for the restaurant model
+
 const restaurantSchema = new Schema({
   name: {
     type: String,
