@@ -36,3 +36,96 @@
     transform: rotate(360deg);
   }
 }
+
+/* Custom Carousel Arrow Styling */
+.carousel-control-prev,
+.carousel-control-next {
+  z-index: 9999 !important;
+  opacity: 0.8 !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  height: 80px !important;
+  margin-top: 0 !important;
+  position: fixed !important;
+}
+
+.carousel-control-prev {
+  left: 20px !important;
+}
+
+.carousel-control-next {
+  right: 20px !important;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  opacity: 1 !important;
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+  background-color: rgba(255,255,255,1) !important;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2) !important;
+}
+
+/* Improve carousel item transition */
+.carousel-item {
+  transition: transform 0.6s ease-in-out;
+}
+
+/* Ensure carousel is properly positioned */
+.carousel {
+  position: relative;
+  z-index: 1;
+}
+
+/* Make sure navbar has consistent z-index */
+.navbar {
+  z-index: 1000 !important;
+}
+
+/* Override Bootstrap carousel max-height if needed */
+#carousel {
+  position: relative;
+  z-index: 1;
+}
+
+/* Add margin-top to account for fixed navbar */
+.carousel {
+  margin-top: 80px;
+}
+
+/* Make carousel more responsive */
+@media (max-width: 768px) {
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 40px !important;
+    height: 60px !important;
+  }
+  
+  .carousel-control-prev {
+    left: 10px !important;
+  }
+  
+  .carousel-control-next {
+    right: 10px !important;
+  }
+  
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    width: 35px !important;
+    height: 35px !important;
+  }
+  
+  .carousel {
+    margin-top: 70px;
+  }
+}
